@@ -2,6 +2,11 @@
 
 Clean personal portfolio website deployed on Netlify, showcasing projects and skills.
 
+
+## Preview
+
+![portfolio-website Preview](./docs/preview.png)
+
 ## Features
 
 - Responsive single-page design
